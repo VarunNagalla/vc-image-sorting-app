@@ -7,6 +7,8 @@ Thumbs.db
 # Local package/install artifacts
 node_modules/
 npm-debug.log*
+.gh-cli/
+gh-cli.zip
 
 # Temporary files
 *.tmp
