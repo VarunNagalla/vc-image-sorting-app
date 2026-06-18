@@ -45,13 +45,13 @@ VC-Image-Sorting-Setup-1.0.0.exe
 Size:
 
 ```text
-111945439 bytes
+111959266 bytes
 ```
 
 SHA-256:
 
 ```text
-C6B7061CB41D942BA3BE7CB898DD8E89C0454EF629D975C387B1E7F98678E383
+05771EE0ECAE9DEC6897C841935B226732572A34FC479D226FA59770599F016A
 ```
 
 The installer is not code-signed. Download it only from the official GitHub release and verify the SHA-256 value before running it.

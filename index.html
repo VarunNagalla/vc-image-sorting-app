@@ -14,7 +14,15 @@
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self' blob:"
     />
+    <meta name="theme-color" content="#20221f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="VC Image Sorting" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <title>VC Image Sorting app</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css?v=8" />
   </head>
   <body>
@@ -135,7 +143,7 @@
               <label class="choose-button primary-choice" for="folderInput">Choose folder</label>
               <label class="choose-button secondary-choice" for="fileInput">Choose individual photos</label>
             </div>
-            <small>JPEG, PNG, WebP and browser-supported formats. Up to 200 photos per batch.</small>
+            <small id="batchLimitText">JPEG, PNG, WebP and browser-supported formats. Up to 200 photos per batch.</small>
           </div>
 
           <div class="model-note" id="modelNote">
@@ -144,6 +152,14 @@
               <strong>Local expression AI</strong>
               <small>Detects faces, blinks, gaze, smiles, candid moments, and group-photo issues.</small>
             </div>
+          </div>
+          <div class="ipad-install" id="ipadInstall">
+            <span class="ipad-install-icon">&#8593;</span>
+            <div>
+              <strong>Install on iPad</strong>
+              <small>In Safari, tap Share and choose Add to Home Screen.</small>
+            </div>
+            <button type="button" id="installAppButton" class="install-app-button">Install</button>
           </div>
         </div>
 
@@ -259,6 +275,11 @@
       </section>
     </main>
 
+    <footer class="site-footer">
+      <span>&copy; 2026 Varun Nagalla. All Rights Reserved.</span>
+      <span>Private, local expression analysis.</span>
+    </footer>
+
     <div class="analysis-overlay hidden" id="analysisOverlay">
       <div class="analysis-card">
         <div class="scan-visual"><span></span><i></i></div>
@@ -298,6 +319,6 @@
       </article>
     </template>
 
-    <script src="app.js?v=8"></script>
+    <script src="app.js?v=9"></script>
   </body>
 </html>

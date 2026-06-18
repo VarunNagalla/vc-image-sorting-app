@@ -1,21 +1,23 @@
-MIT License
+VC Image Sorting
+Copyright (c) 2026 Varun Nagalla. All Rights Reserved.
 
-Copyright (c) 2026 VarunNagalla
+This software, including its source code, design, documentation, branding,
+and original application logic, is proprietary to Varun Nagalla.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+No permission is granted to copy, modify, merge, publish, distribute,
+sublicense, sell, reverse engineer, create derivative works from, or use
+this software for commercial or public purposes without prior written
+permission from Varun Nagalla.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may download and use an official compiled release solely for personal
+evaluation and personal photo-management purposes, unless separate written
+terms grant additional rights.
+
+Third-party software and models bundled with this project remain subject to
+their respective licenses and notices.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY LAW, THE COPYRIGHT OWNER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.

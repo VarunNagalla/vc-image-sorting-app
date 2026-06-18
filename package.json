@@ -4,7 +4,7 @@
   "description": "Expression-first, local AI photo culling for Windows.",
   "main": "desktop/main.cjs",
   "author": "VarunNagalla",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "private": true,
   "scripts": {
     "start": "electron .",
@@ -27,9 +27,14 @@
       "app.js",
       "index.html",
       "styles.css",
+      "manifest.webmanifest",
+      "sw.js",
+      "icons/**/*",
       "desktop/**/*",
       "models/**/*",
       "vendor/**/*",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
       "package.json"
     ],
     "asar": true,

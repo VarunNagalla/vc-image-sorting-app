@@ -415,6 +415,44 @@ h1 em { color: var(--coral); font-style: normal; }
   border-color: #edd4cf;
   background: #fff3f0;
 }
+.ipad-install {
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  align-items: center;
+  gap: 11px;
+  margin-top: 10px;
+  padding: 11px 13px;
+  border: 1px solid #ddd8f1;
+  border-radius: 11px;
+  background: #f6f3ff;
+}
+.ipad-install-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #e8e1ff;
+  color: #6955be;
+  font-size: 18px;
+  font-weight: 700;
+}
+.ipad-install strong, .ipad-install small { display: block; }
+.ipad-install strong { font-size: 11px; }
+.ipad-install small { margin-top: 2px; color: #827d93; font-size: 9px; }
+.install-app-button {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #7360c6;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.install-app-button:hover { background: #6250b1; }
+.ipad-install.installed { display: none; }
 .model-error .model-pulse { background: var(--red); box-shadow: 0 0 0 5px rgba(200,97,84,.12); }
 .trust-row {
   display: grid;
@@ -671,6 +709,17 @@ h1 em { color: var(--coral); font-style: normal; }
   opacity: 0; pointer-events: none; transform: translateY(10px); transition: 180ms ease;
 }
 .toast.visible { opacity: 1; transform: translateY(0); }
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px clamp(20px, 5vw, 72px);
+  border-top: 1px solid var(--line);
+  background: rgba(240,241,235,.7);
+  color: #898d85;
+  font-size: 9px;
+}
 
 @keyframes reveal-up {
   from { opacity: 0; transform: translateY(12px); }
@@ -756,6 +805,9 @@ h1 em { color: var(--coral); font-style: normal; }
   .quality-score { font-size: 12px; }
   .detail-grid { grid-template-columns: 1fr; }
   .detail-grid img { max-height: 48vh; }
+  .ipad-install { grid-template-columns: 36px 1fr; }
+  .install-app-button { grid-column: 1 / -1; }
+  .site-footer { align-items: flex-start; flex-direction: column; gap: 5px; }
 }
 .score-key { display: flex; gap: 12px; }
 .score-key span { display: inline-flex; align-items: center; gap: 5px; color: #888d84; font-size: 8px; }

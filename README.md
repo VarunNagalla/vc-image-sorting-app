@@ -28,6 +28,12 @@ VC-Image-Sorting-Setup-<version>.exe
 
 See [Installation Guide](docs/INSTALLATION.md) for complete steps and Windows SmartScreen information.
 
+## Install on iPad
+
+Open the public website in Safari, select **Share**, then select **Add to Home Screen**. The installed web app opens full-screen and caches its application shell and local AI assets for offline reuse after the first successful load.
+
+The iPad version uses a 100-photo batch limit to reduce memory pressure. See [iPad Guide](docs/IPAD.md).
+
 ## Quick start
 
 1. Install and open VC Image Sorting.
@@ -85,6 +91,7 @@ No software can be guaranteed invulnerable. See [Security Guide](docs/SECURITY.m
 - [Testing Guide](docs/TESTING.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Version 1.0.0 Release Notes](docs/RELEASE_NOTES_1.0.0.md)
+- [iPad Installation Guide](docs/IPAD.md)
 - [Third-Party Notices](THIRD_PARTY_NOTICES.md)
 
 ## Local development
@@ -132,4 +139,4 @@ The installer is written to `release/`.
 
 ## License
 
-Application source is licensed under the [MIT License](LICENSE). Bundled third-party components retain their original licenses.
+Copyright (c) 2026 Varun Nagalla. All Rights Reserved. See [LICENSE](LICENSE). Bundled third-party components retain their original licenses.

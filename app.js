@@ -8,12 +8,16 @@ const state = {
   faceModelError: "",
 };
 
-const MAX_FOLDER_IMAGES = 200;
+const IS_IOS =
+  /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+  (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const MAX_FOLDER_IMAGES = IS_IOS ? 100 : 200;
 const PREVIEW_MAX_EDGE = 720;
 const FACE_ANALYSIS_MAX_EDGE = 512;
 const MAX_ZIP_BYTES = 500 * 1024 * 1024;
 let faceLandmarker = null;
 let faceLandmarkerPromise = null;
+let deferredInstallPrompt = null;
 
 const purposeConfig = {
   memories: {
@@ -67,6 +71,9 @@ const els = {
   toast: document.querySelector("#toast"),
   modelNote: document.querySelector("#modelNote"),
   faceAiStatus: document.querySelector("#faceAiStatus"),
+  installAppButton: document.querySelector("#installAppButton"),
+  ipadInstall: document.querySelector("#ipadInstall"),
+  batchLimitText: document.querySelector("#batchLimitText"),
 };
 
 function clamp(value, min = 0, max = 100) {
@@ -1250,6 +1257,26 @@ function setActiveTabs() {
   });
 }
 
+function isStandaloneApp() {
+  return (
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true
+  );
+}
+
+function updateInstallUI() {
+  if (els.batchLimitText) {
+    els.batchLimitText.textContent =
+      `JPEG, PNG, WebP and browser-supported formats. Up to ${MAX_FOLDER_IMAGES} photos per batch${IS_IOS ? " on iPad" : ""}.`;
+  }
+  if (els.ipadInstall) {
+    els.ipadInstall.classList.toggle("installed", isStandaloneApp());
+  }
+  if (els.installAppButton) {
+    els.installAppButton.textContent = deferredInstallPrompt ? "Install" : IS_IOS ? "How to install" : "Install";
+  }
+}
+
 els.purposeGrid.addEventListener("click", (event) => {
   const button = event.target.closest(".purpose-card");
   if (!button) return;
@@ -1328,4 +1355,40 @@ document.querySelector("#downloadPicks").addEventListener("click", downloadPicks
 document.querySelector("#saveFolder").addEventListener("click", savePicksToFolder);
 document.querySelector("#closeDetail").addEventListener("click", () => els.detailModal.close());
 
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  updateInstallUI();
+});
+
+window.addEventListener("appinstalled", () => {
+  deferredInstallPrompt = null;
+  updateInstallUI();
+  showToast("VC Image Sorting was installed.");
+});
+
+els.installAppButton?.addEventListener("click", async () => {
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    updateInstallUI();
+    return;
+  }
+  if (IS_IOS) {
+    showToast("In Safari, tap Share, then choose Add to Home Screen.");
+    return;
+  }
+  showToast("Use your browser menu and choose Install app or Create shortcut.");
+});
+
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "127.0.0.1" || location.hostname === "localhost")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {
+      // The application remains usable online if offline registration is unavailable.
+    });
+  });
+}
+
 updateFaceModelStatus();
+updateInstallUI();
