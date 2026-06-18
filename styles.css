@@ -26,7 +26,7 @@ body {
     radial-gradient(circle at 92% 8%, rgba(99, 151, 116, .08), transparent 27rem),
     var(--paper);
   color: var(--ink);
-  font-family: "DM Sans", sans-serif;
+  font-family: "Segoe UI", Inter, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -61,15 +61,15 @@ button:disabled { cursor: wait; opacity: .65; }
   align-items: center;
   gap: 10px;
   color: var(--ink);
-  font-family: "Manrope", sans-serif;
+  font-family: "Segoe UI", Inter, Arial, sans-serif;
   font-size: 18px;
   font-weight: 800;
   letter-spacing: -.7px;
   text-decoration: none;
 }
 .brand-copy strong, .brand-copy small { display: block; }
-.brand-copy strong { font-family: "Manrope", sans-serif; font-size: 15px; line-height: 1.1; }
-.brand-copy small { margin-top: 3px; color: #8b9087; font-family: "DM Sans", sans-serif; font-size: 8px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; }
+.brand-copy strong { font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 15px; line-height: 1.1; }
+.brand-copy small { margin-top: 3px; color: #8b9087; font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 8px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; }
 .pro-badge {
   padding: 4px 7px;
   border: 1px solid #dfd8fc;
@@ -146,7 +146,7 @@ button:disabled { cursor: wait; opacity: .65; }
   box-shadow: 0 0 0 5px rgba(255,98,76,.10);
   vertical-align: 1px;
 }
-h1, h2, h3 { font-family: "Manrope", sans-serif; }
+h1, h2, h3 { font-family: "Segoe UI", Inter, Arial, sans-serif; }
 h1 {
   margin: 16px 0 20px;
   font-size: clamp(48px, 6vw, 76px);
@@ -268,7 +268,7 @@ h1 em { color: var(--coral); font-style: normal; }
   backdrop-filter: blur(10px);
 }
 .sample-score span { font-size: 8px; }
-.sample-score strong { font-family: "Manrope", sans-serif; font-size: 17px; }
+.sample-score strong { font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 17px; }
 .setup-card {
   padding: clamp(26px, 4vw, 46px);
   border: 1px solid var(--line);
@@ -436,7 +436,7 @@ h1 em { color: var(--coral); font-style: normal; }
   border-radius: 12px;
   background: rgba(255,255,255,.42);
 }
-.trust-row b { grid-row: 1 / 3; color: #b5b8af; font-family: "Manrope", sans-serif; font-size: 10px; }
+.trust-row b { grid-row: 1 / 3; color: #b5b8af; font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 10px; }
 .trust-row strong { color: var(--ink); font-size: 10px; }
 .trust-row small { margin-top: 3px; color: #92968d; font-size: 8px; }
 
@@ -464,7 +464,7 @@ h1 em { color: var(--coral); font-style: normal; }
   padding: 11px 0; border-bottom: 1px solid #dfe1d9;
 }
 .score-summary div:hover { padding-right: 4px; padding-left: 4px; border-radius: 8px; background: rgba(255,255,255,.46); }
-.score-summary strong { font-family: "Manrope", sans-serif; font-size: 25px; }
+.score-summary strong { font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 25px; }
 .score-summary small { color: #898d84; font-size: 10px; }
 .score-summary .green strong { color: var(--green); }
 .score-summary .muted strong { color: #999d94; }
@@ -521,7 +521,7 @@ h1 em { color: var(--coral); font-style: normal; }
   margin: 0 auto 14px;
 }
 .main-list-label strong, .main-list-label span { display: block; }
-.main-list-label strong { font-family: "Manrope", sans-serif; font-size: 14px; }
+.main-list-label strong { font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 14px; }
 .main-list-label span { margin-top: 3px; color: var(--muted); font-size: 10px; }
 .view-tabs {
   max-width: 1400px; display: flex; gap: 25px; margin: 0 auto 20px;
@@ -615,7 +615,7 @@ h1 em { color: var(--coral); font-style: normal; }
 .photo-info strong, .photo-info span { display: block; }
 .photo-name { overflow: hidden; font-size: 11px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
 .photo-reason { margin-top: 4px; color: #888d84; font-size: 9px; line-height: 1.35; }
-.quality-score { color: var(--green); font-family: "Manrope", sans-serif; font-size: 14px; }
+.quality-score { color: var(--green); font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 14px; }
 .score-bar { height: 4px; overflow: hidden; margin: 0 4px; border-radius: 99px; background: #e1e3dc; }
 .score-bar i { display: block; height: 100%; border-radius: inherit; background: var(--green); }
 .empty-filter { padding: 90px 20px; text-align: center; color: var(--muted); }

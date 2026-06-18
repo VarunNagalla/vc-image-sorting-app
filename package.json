@@ -1,0 +1,58 @@
+{
+  "name": "vc-image-sorting-app",
+  "version": "1.0.0",
+  "description": "Expression-first, local AI photo culling for Windows.",
+  "main": "desktop/main.cjs",
+  "author": "VarunNagalla",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check app.js && node --check desktop/main.cjs",
+    "smoke": "set VC_SMOKE_TEST=1&& electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "42.4.1",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.varunnagalla.vcimagesorting",
+    "productName": "VC Image Sorting",
+    "artifactName": "VC-Image-Sorting-Setup-${version}.${ext}",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "app.js",
+      "index.html",
+      "styles.css",
+      "desktop/**/*",
+      "models/**/*",
+      "vendor/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "models/**/*",
+      "vendor/mediapipe/wasm/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "VC Image Sorting"
+    }
+  }
+}

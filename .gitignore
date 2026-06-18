@@ -9,6 +9,8 @@ node_modules/
 npm-debug.log*
 .gh-cli/
 gh-cli.zip
+release/
+dist/
 
 # Temporary files
 *.tmp
