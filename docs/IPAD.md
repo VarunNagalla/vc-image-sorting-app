@@ -9,7 +9,7 @@
 
 ## Install
 
-1. Open the public VC Image Sorting website in **Safari**.
+1. Open [https://varunnagalla.github.io/vc-image-sorting-app/](https://varunnagalla.github.io/vc-image-sorting-app/) in **Safari**.
 2. Allow the first page load to complete.
 3. Tap the **Share** button.
 4. Scroll down and select **Add to Home Screen**.

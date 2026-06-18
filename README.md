@@ -30,7 +30,7 @@ See [Installation Guide](docs/INSTALLATION.md) for complete steps and Windows Sm
 
 ## Install on iPad
 
-Open the public website in Safari, select **Share**, then select **Add to Home Screen**. The installed web app opens full-screen and caches its application shell and local AI assets for offline reuse after the first successful load.
+Open [VC Image Sorting for iPad](https://varunnagalla.github.io/vc-image-sorting-app/) in Safari, select **Share**, then select **Add to Home Screen**. The installed web app opens full-screen and caches its application shell and local AI assets for offline reuse after the first successful load.
 
 The iPad version uses a 100-photo batch limit to reduce memory pressure. See [iPad Guide](docs/IPAD.md).
 
