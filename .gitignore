@@ -1,0 +1,13 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local package/install artifacts
+node_modules/
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.log
